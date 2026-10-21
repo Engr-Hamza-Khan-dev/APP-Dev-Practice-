@@ -1,0 +1,24 @@
+<resources>
+    <!-- App & General -->
+    <string name="app_name">Asistencia Inteligente</string>
+    <string name="tagline">Gestión de asistencia rápida y confiable</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Bienvenido de nuevo</string>
+    <string name="sign_in_subtitle">Inicia sesión en tu cuenta</string>
+    <string name="username">Nombre de usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="log_in">INICIAR SESIÓN</string>
+    <string name="dont_have_account">¿No tienes una cuenta? Regístrate</string>
+
+    <!-- Module Titles -->
+    <string name="module_mark_attendance">Marcar Asistencia</string>
+    <string name="module_history">Historial de Asistencia</string>
+    <string name="module_students">Estudiantes / Empleados</string>
+    <string name="module_reports">Informes</string>
+    <string name="module_settings">Configuración</string>
+    <string name="module_profile">Perfil de Usuario</string>
+    <string name="module_card_title">Tarjeta de Estudiante</string>
+    <string name="module_card_desc">Identificación digital y perfil</string>
+</resources>

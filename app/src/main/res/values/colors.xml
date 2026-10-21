@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Requested Color Theme (#355B49, #78917B, #C8D5C0, #F6F5EF, #FFFFFF) -->
+    <color name="navy_primary">#355B49</color>
+    <color name="sidebar">#355B49</color>
+    <color name="navy_dark">#243C31</color>
+    <color name="navy_light">#355B49</color>
+
+    <color name="teal_accent">#78917B</color>
+    <color name="teal_dark">#355B49</color>
+    <color name="teal_light">#C8D5C0</color>
+
+    <color name="primary">#355B49</color>
+    <color name="primary_dark">#243C31</color>
+    <color name="accent">#78917B</color>
+    <color name="button_hover">#243C31</color>
+
+    <!-- Backgrounds & Borders -->
+    <color name="bg_light">#F6F5EF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="border_color">#C8D5C0</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#355B49</color>
+    <color name="text_secondary">#78917B</color>
+    <color name="text_light">#8C9C8F</color>
+
+    <!-- Attendance Status Colors -->
+    <color name="status_present">#278052</color>
+    <color name="status_present_bg">#E8F5E9</color>
+
+    <color name="status_late">#B98139</color>
+    <color name="status_late_bg">#FFF3E0</color>
+
+    <color name="status_absent">#C94C4C</color>
+    <color name="status_absent_bg">#FFEBEE</color>
+</resources>

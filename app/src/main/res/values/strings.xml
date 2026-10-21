@@ -1,0 +1,90 @@
+<resources>
+    <!-- App & General -->
+    <string name="app_name">Smart Attendance</string>
+    <string name="tagline">Fast &amp; Reliable Attendance Management</string>
+    <string name="app_logo_desc">Smart Attendance Logo</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_subtitle">Sign in to your account</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="log_in">LOG IN</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_or_reg">Registration No. / Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register_button">REGISTER</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+
+    <!-- Forgot & Reset Password -->
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_subtitle">Enter your email or registration number and we\'ll send you instructions to reset your password.</string>
+    <string name="send_reset_link">SEND RESET LINK</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Please enter and confirm your new password below.</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="update_password_button">UPDATE PASSWORD</string>
+
+    <!-- Landing / Dashboard Screen -->
+    <string name="landing_title">Smart Attendance</string>
+    <string name="landing_greeting">Hello, Student / Employee!</string>
+    <string name="landing_subtitle">Select a module to continue</string>
+    <string name="main_modules">Attendance Modules</string>
+
+    <!-- Module Titles & Descriptions -->
+    <string name="module_card_title">Student Card</string>
+    <string name="module_card_desc">Digital ID &amp; Profile</string>
+    <string name="module_mark_attendance">Mark Attendance</string>
+    <string name="module_mark_desc">Take &amp; submit daily attendance</string>
+    <string name="module_history">Attendance History</string>
+    <string name="module_history_desc">View past attendance records</string>
+    <string name="module_students">Students / Employees</string>
+    <string name="module_students_desc">Manage registered members</string>
+    <string name="module_reports">Reports</string>
+    <string name="module_reports_desc">Analytics &amp; monthly summary</string>
+    <string name="module_settings">Settings</string>
+    <string name="module_settings_desc">App preferences &amp; options</string>
+    <string name="module_profile">User Profile</string>
+    <string name="module_profile_desc">View &amp; edit personal details</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">User Profile</string>
+    <string name="profile_name">Muhammad Hamza Khan</string>
+    <string name="profile_id">ID: 24-ARID-1044</string>
+    <string name="profile_dept">BS Software Engineering</string>
+    <string name="profile_email">hamza@example.com</string>
+    <string name="profile_attendance_rate">Overall Attendance: 92%</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Feature Screen Titles -->
+    <string name="title_mark_attendance">Mark Attendance</string>
+    <string name="title_history">Attendance History</string>
+    <string name="title_students">Members List</string>
+    <string name="title_reports">Attendance Reports</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Status Labels -->
+    <string name="status_present">Present</string>
+    <string name="status_late">Late</string>
+    <string name="status_absent">Absent</string>
+
+    <!-- Legacy / Extra Strings -->
+    <string name="hint_num1">Enter first number</string>
+    <string name="hint_num2">Enter second number</string>
+    <string name="add">+</string>
+    <string name="sub">-</string>
+    <string name="mul">*</string>
+    <string name="div">/</string>
+    <string name="result">Result: %1$s</string>
+    <string name="error_empty">Please enter both numbers</string>
+    <string name="error_div_zero">Cannot divide by zero</string>
+</resources>
