@@ -35,13 +35,12 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Session: BS SE (Morning) • Date: Today"
+                android:text="Choose Attendance Marking Method"
                 android:textColor="@color/teal_light"
                 android:textSize="14sp" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
-    <!-- Student Attendance Marking List -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -53,210 +52,216 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Student Item 1 -->
+            <!-- 1. QR Code Scan Method Card -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardQrScan"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
+                android:layout_marginBottom="14dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="2dp">
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
-                    android:padding="14dp">
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="QR Code"
+                        app:srcCompat="@drawable/ic_reports" />
 
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
                         android:layout_weight="1"
                         android:orientation="vertical">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Muhammad Hamza Khan"
+                            android:text="1. QR Code Scan"
                             android:textColor="@color/text_primary"
-                            android:textSize="15sp"
+                            android:textSize="16sp"
                             android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="24-ARID-1044"
+                            android:layout_marginTop="2dp"
+                            android:text="Scan teacher\'s dynamic classroom QR code"
                             android:textColor="@color/text_secondary"
                             android:textSize="13sp" />
                     </LinearLayout>
-
-                    <RadioGroup
-                        android:id="@+id/rgStatus1"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal">
-
-                        <RadioButton
-                            android:id="@+id/rbPresent1"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:checked="true"
-                            android:text="P"
-                            android:textColor="@color/status_present" />
-
-                        <RadioButton
-                            android:id="@+id/rbLate1"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="L"
-                            android:textColor="@color/status_late" />
-
-                        <RadioButton
-                            android:id="@+id/rbAbsent1"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="A"
-                            android:textColor="@color/status_absent" />
-                    </RadioGroup>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
-            <!-- Student Item 2 -->
+            <!-- 2. Bluetooth Method Card -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardBluetooth"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
+                android:layout_marginBottom="14dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="2dp">
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
-                    android:padding="14dp">
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="Bluetooth"
+                        app:srcCompat="@drawable/ic_settings" />
 
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
                         android:layout_weight="1"
                         android:orientation="vertical">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Ali Raza"
+                            android:text="2. Bluetooth Beacon"
                             android:textColor="@color/text_primary"
-                            android:textSize="15sp"
+                            android:textSize="16sp"
                             android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="24-ARID-1045"
+                            android:layout_marginTop="2dp"
+                            android:text="Connect to classroom beacon transmitter"
                             android:textColor="@color/text_secondary"
                             android:textSize="13sp" />
                     </LinearLayout>
-
-                    <RadioGroup
-                        android:id="@+id/rgStatus2"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal">
-
-                        <RadioButton
-                            android:id="@+id/rbPresent2"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:checked="true"
-                            android:text="P"
-                            android:textColor="@color/status_present" />
-
-                        <RadioButton
-                            android:id="@+id/rbLate2"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="L"
-                            android:textColor="@color/status_late" />
-
-                        <RadioButton
-                            android:id="@+id/rbAbsent2"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="A"
-                            android:textColor="@color/status_absent" />
-                    </RadioGroup>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
-            <!-- Student Item 3 -->
+            <!-- 3. Location-based Method Card -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardLocation"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="12dp"
+                android:layout_marginBottom="14dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="2dp">
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
-                    android:padding="14dp">
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="Location"
+                        app:srcCompat="@drawable/ic_profile" />
 
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
                         android:layout_weight="1"
                         android:orientation="vertical">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Usman Ahmed"
+                            android:text="3. Location-Based (GPS)"
                             android:textColor="@color/text_primary"
-                            android:textSize="15sp"
+                            android:textSize="16sp"
                             android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="24-ARID-1046"
+                            android:layout_marginTop="2dp"
+                            android:text="Verify presence within classroom geofence"
                             android:textColor="@color/text_secondary"
                             android:textSize="13sp" />
                     </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
 
-                    <RadioGroup
-                        android:id="@+id/rgStatus3"
+            <!-- Live Simulation Panel -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardSimulation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="14dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="3dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvSimTitle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="horizontal">
+                        android:text="Simulation Status"
+                        android:textColor="@color/navy_primary"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
 
-                        <RadioButton
-                            android:id="@+id/rbPresent3"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="P"
-                            android:textColor="@color/status_present" />
+                    <ProgressBar
+                        android:id="@+id/progressSimulation"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:indeterminate="true"
+                        android:visibility="gone" />
 
-                        <RadioButton
-                            android:id="@+id/rbLate3"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:checked="true"
-                            android:text="L"
-                            android:textColor="@color/status_late" />
+                    <TextView
+                        android:id="@+id/tvSimDetails"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Select a method above to start verification simulation."
+                        android:textColor="@color/text_secondary"
+                        android:textSize="13sp" />
 
-                        <RadioButton
-                            android:id="@+id/rbAbsent3"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="A"
-                            android:textColor="@color/status_absent" />
-                    </RadioGroup>
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSimulateAgain"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="10dp"
+                        android:text="Re-run Simulation"
+                        android:textSize="13sp"
+                        app:cornerRadius="8dp" />
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
@@ -269,7 +274,7 @@
         android:layout_height="54dp"
         android:layout_margin="16dp"
         android:backgroundTint="@color/navy_primary"
-        android:text="Submit Attendance"
+        android:text="Verify &amp; Submit Attendance"
         android:textSize="16sp"
         android:textStyle="bold"
         app:cornerRadius="12dp" />

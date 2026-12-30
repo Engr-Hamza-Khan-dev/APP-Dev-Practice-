@@ -1,0 +1,17 @@
+Issue Type,Summary,Description,Priority,Status,Labels
+Epic,Authentication & Onboarding,"Splash screen, login with saved credentials, registration, forgot password, and reset password flows.",High,Done,auth
+Task,Implement Splash Screen with Auto-Transition,"Create SplashActivity with app branding and timed transition to Login screen.",Medium,Done,ui
+Task,Build Login & Saved Credentials Persistence,"Implement Login activity with validation, default credentials pre-fill (24-ARID-1044), and SharedPreferences persistence.",High,Done,auth
+Task,Implement Registration & Password Recovery Flows,"Create RegisterActivity, ForgotPasswordActivity, and ResetPasswordActivity screens.",Medium,Done,auth
+Epic,Navigation & Dashboard Architecture,"Home dashboard grid, Navigation Drawer, Tab Navigation, Options Menu, and Popup Menu.",High,Done,navigation
+Task,Create Landing Dashboard & Navigation Drawer,"Implement LandingActivity with module cards, DrawerLayout, NavigationView, and proper back-press handling.",High,Done,navigation
+Task,Implement Student Directory with Tab Filtering & Menus,"Build StudentsActivity with RecyclerView, TabLayout (All/Present/Absent SQLite filtering), Options Menu, and Popup Menu.",High,Done,sqlite
+Epic,Attendance Marking & Simulation,"Interactive attendance marking via QR Code Scan, Bluetooth Beacon, and Location-Based GPS geofencing.",Highest,Done,attendance
+Task,Build Mark Attendance Screen with QR/BLE/GPS Simulations,"Implement MarkAttendanceActivity with live simulation panel, progress indicator, dynamic QR token, BLE RSSI/distance, GPS geofence verification, and SQLite persistence.",Highest,Done,simulation
+Task,Build Attendance History & Analytics Reports,"Implement AttendanceHistoryActivity reading from SQLite and ReportsActivity for attendance summaries.",Medium,Done,reports
+Epic,Offline Storage & Web Services (Assignment 4),"SQLite database, SharedPreferences settings, REST API GET/POST client, Postman testing guide, and embedded WebView mini browser.",Highest,Done,assignment4
+Task,Design SQLite Database Helper,"Implement AttendanceDatabaseHelper with students and attendance_records tables, seed data, CRUD methods, and status filter queries.",High,Done,sqlite
+Task,Implement SharedPreferences in SettingsActivity,"Persist Notifications and Auto-sync MaterialSwitch states locally using SharedPreferences (SmartAttendancePrefs).",High,Done,settings
+Task,Implement REST API Client (GET & POST) & Postman Guide,"Build ApiClientActivity using HttpURLConnection for GET and JSON POST attendance sync with HTTP status display and Postman instructions.",High,Done,rest-api
+Task,Build Embedded WebView Mini Browser,"Implement WebViewActivity with URL bar, Go/Back/Forward/Refresh controls, loading ProgressBar, and OnBackPressedCallback.",High,Done,webview
+Task,Build Verification & Debug APK Compilation,"Run Gradle assembleDebug and verify all activities, layouts, and database queries compile without errors.",High,Done,build

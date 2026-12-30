@@ -1,6 +1,7 @@
 package com.example.myapplication;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -13,6 +14,11 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class Login extends AppCompatActivity {
+
+    private static final String DEFAULT_USERNAME = "24-ARID-1044";
+    private static final String DEFAULT_PASSWORD = "password123";
+    private static final String KEY_SAVED_USERNAME = "saved_username";
+    private static final String KEY_SAVED_PASSWORD = "saved_password";
 
     private EditText etUsername;
     private EditText etPassword;
@@ -34,6 +40,10 @@ public class Login extends AppCompatActivity {
         btnLogin = findViewById(R.id.btnLogin);
         TextView tvSignUpLink = findViewById(R.id.tvSignUpLink);
         TextView tvForgotPassword = findViewById(R.id.tvForgotPassword);
+
+        SharedPreferences prefs = getSharedPreferences(SettingsActivity.PREFS_NAME, MODE_PRIVATE);
+        etUsername.setText(prefs.getString(KEY_SAVED_USERNAME, DEFAULT_USERNAME));
+        etPassword.setText(prefs.getString(KEY_SAVED_PASSWORD, DEFAULT_PASSWORD));
 
         tvForgotPassword.setOnClickListener(v -> {
             Intent intent = new Intent(Login.this, ForgotPasswordActivity.class);
@@ -60,6 +70,11 @@ public class Login extends AppCompatActivity {
                 etPassword.requestFocus();
                 return;
             }
+
+            prefs.edit()
+                    .putString(KEY_SAVED_USERNAME, username)
+                    .putString(KEY_SAVED_PASSWORD, password)
+                    .apply();
 
             Intent intent = new Intent(Login.this, LandingActivity.class);
             startActivity(intent);

@@ -1,6 +1,7 @@
 package com.example.myapplication;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -11,7 +12,15 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.google.android.material.materialswitch.MaterialSwitch;
+
 public class SettingsActivity extends AppCompatActivity {
+
+    public static final String PREFS_NAME = "SmartAttendancePrefs";
+    public static final String KEY_NOTIFICATIONS = "notifications_enabled";
+    public static final String KEY_AUTO_SYNC = "auto_sync_enabled";
+
+    private SharedPreferences sharedPreferences;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,8 +34,38 @@ public class SettingsActivity extends AppCompatActivity {
             return insets;
         });
 
+        sharedPreferences = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
+
+        MaterialSwitch switchNotifications = findViewById(R.id.switchNotifications);
+        MaterialSwitch switchAutoSync = findViewById(R.id.switchAutoSync);
         TextView tvChangePassword = findViewById(R.id.tvChangePassword);
         TextView tvAboutApp = findViewById(R.id.tvAboutApp);
+
+        if (switchNotifications != null) {
+            boolean notificationsEnabled = sharedPreferences.getBoolean(KEY_NOTIFICATIONS, true);
+            switchNotifications.setChecked(notificationsEnabled);
+            switchNotifications.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                sharedPreferences.edit().putBoolean(KEY_NOTIFICATIONS, isChecked).apply();
+                Toast.makeText(
+                        SettingsActivity.this,
+                        "Notifications " + (isChecked ? "enabled" : "disabled"),
+                        Toast.LENGTH_SHORT
+                ).show();
+            });
+        }
+
+        if (switchAutoSync != null) {
+            boolean autoSyncEnabled = sharedPreferences.getBoolean(KEY_AUTO_SYNC, true);
+            switchAutoSync.setChecked(autoSyncEnabled);
+            switchAutoSync.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                sharedPreferences.edit().putBoolean(KEY_AUTO_SYNC, isChecked).apply();
+                Toast.makeText(
+                        SettingsActivity.this,
+                        "Auto-sync " + (isChecked ? "enabled" : "disabled"),
+                        Toast.LENGTH_SHORT
+                ).show();
+            });
+        }
 
         if (tvChangePassword != null) {
             tvChangePassword.setOnClickListener(v -> {
